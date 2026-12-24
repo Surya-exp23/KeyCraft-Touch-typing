@@ -9,7 +9,7 @@
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/Surya-exp23/SP0515-Major-Project--KeyCraft-/graphs/commit-activity) -->
 
 <div>
-<img src="./home-landing page/assests/logo main.png" alt="KeyCraft Logo" width="100"/>
+<img src="./home-landing page/assests/logo main.webp" alt="KeyCraft Logo" width="100"/>
 </div>
 
 *Where speed meets precision. Master the art of typing with KeyCraft.*
@@ -198,7 +198,7 @@ keyCraft/
 <table align="center">
   <tr>
     <td align="center" width="200">
-      <img src="./about us/assests/pfp1.png" alt="Team Member" style="border-radius: 50%;" width="100"/><br/>
+      <img src="./about us/assests/pfp1.webp" alt="Team Member" style="border-radius: 50%;" width="100"/><br/>
       <b>Surendra singh</b><br/>
       <sub>Project Lead & frontend dev</sub><br/> <br>
       <a href="https://www.linkedin.com/in/surendra-singh-a39b281b4/">
@@ -206,7 +206,7 @@ keyCraft/
       </a>
     </td>
     <td align="center" width="200">
-      <img src="./about us/assests/pfp5.jpeg" alt="Team Member" style="border-radius: 50%;" width="100"/><br/>
+      <img src="./about us/assests/pfp5.webp" alt="Team Member" style="border-radius: 50%;" width="100"/><br/>
       <b>Tanuj yadav</b><br/>
       <sub>Frontend Developer</sub><br/> <br>
       <a href="https://www.linkedin.com/in/tanuj-yadav-7a7137325/">
@@ -214,7 +214,7 @@ keyCraft/
       </a>
     </td>
     <td align="center" width="200">
-      <img src="./about us/assests/pfp4.jpeg" alt="Team Member" style="border-radius: 50%;" width="100"/><br/>
+      <img src="./about us/assests/pfp4.webp" alt="Team Member" style="border-radius: 50%;" width="100"/><br/>
       <b>Tanuraj Bhati</b><br/>
       <sub>frontend developer</sub><br/> <br>
       <a href="https://www.linkedin.com/in/tanuraj-bhati-861568324/">
@@ -224,7 +224,7 @@ keyCraft/
   </tr>
   <tr>
     <td align="center" width="200">
-      <img src="./about us/assests/pfp3.jpeg" alt="Team Member" style="border-radius: 50%;" width="100"/><br/>
+      <img src="./about us/assests/pfp3.webp" alt="Team Member" style="border-radius: 50%;" width="100"/><br/>
       <b>Suraj</b><br/>
       <sub>frontend developer</sub><br/> <br>
       <a href="https://www.linkedin.com/in/suraj-prajapat-324880349">
@@ -232,7 +232,7 @@ keyCraft/
       </a>
     </td>
     <td align="center" width="200">
-      <img src="./about us/assests/pfp2.jpeg" alt="Team Member" style="border-radius: 50%;" width="100"/><br/>
+      <img src="./about us/assests/pfp2.webp" alt="Team Member" style="border-radius: 50%;" width="100"/><br/>
       <b>Manisha </b><br/>
       <sub>frontend developer</sub><br/> <br>
       <a href="https://www.linkedin.com/in/manisha-goswami-30408a359">
